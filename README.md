@@ -1,6 +1,6 @@
 # From Fairness Metrics to Fair Decisions: supplementary data
 
-Coding of the 69 studies included in the systematic review *From Fairness Metrics to Fair Decisions: A Systematic Review of Student Risk Prediction in Learning Analytics* (Marcon, Queiroga, Ramos, Roque, Ochoa, Isotani, Bittencourt, Vieira and Cechinel).
+Coding of the 69 studies included in the systematic review *From Fairness Metrics to Fair Decisions: A Systematic Review of Student Risk Prediction in Learning Analytics* by Matheus Marcon, Emanuel Queiroga, Vinicius Ramos, Felipe Roque, Xavier Ochoa, Seiji Isotani, Ig Bittencourt, Thales Vieira and Cristian Cechinel.
 
 ## File
 
